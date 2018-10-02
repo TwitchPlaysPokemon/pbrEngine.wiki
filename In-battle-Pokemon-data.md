@@ -61,9 +61,9 @@ Below are incomplete notes on the data present:
 
 
 
-# If Curr HP is over max HP, getting damaged will reduce health to max hp.  so to increase hp you should update both curr and max hps to have it work properly.
-# curr hp updates show up on overlay, but max hp updates don't.
-# status flags:
+If Curr HP is over max HP, getting damaged will reduce health to max hp.  so to increase hp you should update both curr and max hps to have it work properly.
+curr hp updates show up on overlay, but max hp updates don't.
+status flags:
 	0x80 = toxic psn
 	0x40 = prz
 	0x20 = frz
@@ -90,7 +90,6 @@ TYPES
     ICE         = 0X0F
     DRAGON      = 0X10
     DARK        = 0X11
-    # Manually setting 0X09, 0X12 results in typeless behavior. Probably the same
-    # for 0x13+.
+    Manually setting 0X09, 0X12 results in typeless behavior. Probably the same for 0x13+.
 	
 It's possible there may be some errors in these notes.
