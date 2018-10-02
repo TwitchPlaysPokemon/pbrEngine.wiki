@@ -4,12 +4,15 @@ Most data is modifiable.  Modifying data may fail to trigger appropriate animati
 
 NestedLoc is defined in pbrEngine/memorymap/addresses.py.
 
+```
 IB_BLUE             = NestedLoc(0x6405C0, 192, [0x30, 0x2D40])
 IB_RED              = NestedLoc(0x6405C0, 192, [0x30, 0x2D40 + 0x192])
+```
 
 These contain garbage prior to the appearance of the first move selection screen of the battle.
 
 Below are incomplete notes on the data present:
+```
 0x00 	species
 0x02	atk
 0x04	def
@@ -58,38 +61,42 @@ Below are incomplete notes on the data present:
 
 0x78	Item
 0x7F	Ball
-
+```
 
 
 If Curr HP is over max HP, getting damaged will reduce health to max hp.  so to increase hp you should update both curr and max hps to have it work properly.
 curr hp updates show up on overlay, but max hp updates don't.
 status flags:
-	0x80 = toxic psn
-	0x40 = prz
-	0x20 = frz
-	0x10 = brn
-	0x08 = psn
-	0x07 = sleep countdown
+```
+0x80 = toxic psn
+0x40 = prz
+0x20 = frz
+0x10 = brn
+0x08 = psn
+0x07 = sleep countdown
+```
 	
 TYPES
-    NORMAL      = 0X00
-    FIGHTING    = 0X01
-    FLYING      = 0X02
-    POISON      = 0X03
-    GROUND      = 0X04
-    ROCK        = 0X05
-    BUG         = 0X06
-    GHOST       = 0X07
-    STEEL       = 0X08
+```
+NORMAL      = 0X00
+FIGHTING    = 0X01
+FLYING      = 0X02
+POISON      = 0X03
+GROUND      = 0X04
+ROCK        = 0X05
+BUG         = 0X06
+GHOST       = 0X07
+STEEL       = 0X08
 
-    FIRE        = 0X0A
-    WATER       = 0X0B
-    GRASS       = 0X0C
-    ELECTRIC    = 0X0D
-    PSYCHIC     = 0X0E
-    ICE         = 0X0F
-    DRAGON      = 0X10
-    DARK        = 0X11
-    Manually setting 0X09, 0X12 results in typeless behavior. Probably the same for 0x13+.
-	
+FIRE        = 0X0A
+WATER       = 0X0B
+GRASS       = 0X0C
+ELECTRIC    = 0X0D
+PSYCHIC     = 0X0E
+ICE         = 0X0F
+DRAGON      = 0X10
+DARK        = 0X11
+```
+Manually setting 0X09, 0X12 results in typeless behavior. Probably the same for 0x13+.
+
 It's possible there may be some errors in these notes.
