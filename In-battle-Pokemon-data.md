@@ -46,9 +46,9 @@ Below are incomplete notes on the data present:
 0x35	Happiness
 
 
-0x3E 	Curr HP
+0x4E 	Curr HP
 
-0x42	Max HP 
+0x52	Max HP 
 
 0x6E	toxic psn countup
 0x6F	status flags
