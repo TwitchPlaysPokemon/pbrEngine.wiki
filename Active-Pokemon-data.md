@@ -1,4 +1,4 @@
-Nested pointers to 192 bytes of data per Pokemon, for the two Pokemon currently out in a PBR Singles battle.  May be useful for new features.
+Nested pointers to 192 bytes of data per Pokemon, for the Pokemon currently active in a PBR battle.  May be useful for new features.
 
 Most data is modifiable.  Modifying data may fail to trigger appropriate animations.  Note memory reads sometimes fail about 1/1000 of the time, reading 0 instead of whatever the correct value is.  This seems to happen only with 92xxxxxx addresses, and not with the 80xxxxxx addresses.
 
